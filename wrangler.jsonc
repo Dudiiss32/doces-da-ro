@@ -1,0 +1,8 @@
+// Diz ao Cloudflare o que publicar: os arquivos prontos da pasta dist/, sem servidor.
+{
+  "name": "doces-da-ro",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
