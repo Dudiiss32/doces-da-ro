@@ -1,9 +1,5 @@
 import { config } from '../config';
-import { IconeWhatsApp } from './Ilustracoes';
-
-export function linkWhatsApp(mensagem: string): string {
-  return `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(mensagem)}`;
-}
+import { BotaoWhatsApp } from './BotaoWhatsApp';
 
 export function Rodape() {
   return (
@@ -14,14 +10,11 @@ export function Rodape() {
             <h2 className="titulo-manuscrito">Ficou com alguma dúvida?</h2>
             <p>Me chama no WhatsApp que eu te respondo assim que sair do forno.</p>
           </div>
-          <a
+          <BotaoWhatsApp
             className="botao botao-claro"
-            href={linkWhatsApp(`Oi! Vim pelo site da ${config.nomeLoja} e queria tirar uma dúvida.`)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <IconeWhatsApp /> Chamar no WhatsApp
-          </a>
+            texto="Chamar no WhatsApp"
+            mensagem={`Oi! Vim pelo site da ${config.nomeLoja} e queria tirar uma dúvida.`}
+          />
         </div>
       </section>
       <footer className="rodape">
