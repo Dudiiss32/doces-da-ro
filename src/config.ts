@@ -2,6 +2,11 @@
 // Os valores marcados com AJUSTAR são exemplos: trocar pelos dados reais da cliente.
 
 export const config = {
+  // Enquanto for true, os botões de WhatsApp não abrem conversa nenhuma: mostram um
+  // aviso de que o projeto é uma demonstração, junto da mensagem que seria enviada.
+  // Virar para false no dia em que `whatsapp` abaixo tiver um número de verdade.
+  modoDemonstracao: true,
+
   nomeLoja: 'Doces da Rô',
   cidade: 'Bento Gonçalves, RS',
   instagram: 'docesdaro', // AJUSTAR

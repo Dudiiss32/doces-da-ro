@@ -99,9 +99,11 @@ export function Painel() {
                         {proximo.texto}
                       </button>
                     )}
-                    <a className="botao botao-pequeno botao-contorno" href={`https://wa.me/55${e.whatsapp}`} target="_blank" rel="noopener noreferrer">
-                      WhatsApp
-                    </a>
+                    {!config.modoDemonstracao && (
+                      <a className="botao botao-pequeno botao-contorno" href={`https://wa.me/55${e.whatsapp}`} target="_blank" rel="noopener noreferrer">
+                        WhatsApp
+                      </a>
+                    )}
                     {e.status !== 'entregue' && confirmando !== e.id && (
                       <button type="button" className="botao botao-pequeno botao-texto" onClick={() => setConfirmando(e.id)}>
                         Cancelar

@@ -4,8 +4,8 @@ import { buscarProduto, formatarPreco, PRODUTOS } from '../data/produtos';
 import { criarEncomenda, situacaoDoDia, useAgenda, type Encomenda, type SituacaoDia } from '../lib/agenda';
 import { dataPorExtenso, deISO, NOMES_MESES } from '../lib/datas';
 import { Calendario } from '../components/Calendario';
-import { IconeWhatsApp, Seta } from '../components/Ilustracoes';
-import { linkWhatsApp } from '../components/Rodape';
+import { Seta } from '../components/Ilustracoes';
+import { BotaoWhatsApp } from '../components/BotaoWhatsApp';
 
 const TEXTO_SITUACAO: Record<SituacaoDia, string> = {
   livre: 'livre',
@@ -220,9 +220,7 @@ function Confirmacao({ encomenda, total }: { encomenda: Encomenda; total: number
         Pra confirmar, manda a mensagem no WhatsApp e paga o sinal de {config.sinalPercentual}% (
         {formatarPreco(total * config.sinalPercentual / 100)}) no Pix.
       </p>
-      <a className="botao botao-grande botao-cheio" href={linkWhatsApp(mensagem)} target="_blank" rel="noopener noreferrer">
-        <IconeWhatsApp /> Enviar no WhatsApp
-      </a>
+      <BotaoWhatsApp className="botao botao-grande botao-cheio" texto="Enviar no WhatsApp" mensagem={mensagem} />
       <a href="#/" className="voltar"><Seta direcao="esquerda" /> Voltar ao início</a>
     </main>
   );

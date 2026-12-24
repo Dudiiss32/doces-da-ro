@@ -243,3 +243,28 @@ legend { font-size: 17px; font-weight: 800; margin-bottom: 12px; padding: 0; }
 .status-entregue { background: #E6EEF2; color: #24495A; }
 .status-cancelada { background: #EFE3E3; color: #6B4A4E; }
 .restaurar { align-self: flex-start; }
+
+/* ---------- Aviso de projeto de demonstração ---------- */
+.demo-bloco { display: contents; }
+.aviso-demo {
+  grid-column: 1 / -1;
+  flex: 1 0 100%;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  background: var(--branco);
+  color: var(--vinho-escuro);
+  text-align: left;
+}
+.aviso-demo p { margin: 0 0 10px; font-size: 15px; }
+.aviso-demo-mensagem {
+  margin: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--rosa-claro);
+  color: var(--texto-suave);
+  font: 400 14px/1.5 Nunito, sans-serif;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
