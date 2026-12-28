@@ -25,9 +25,15 @@ export function Rodape() {
               {config.cidade}
               <br />
               Instagram:{' '}
-              <a href={`https://instagram.com/${config.instagram}`} target="_blank" rel="noopener noreferrer">
-                @{config.instagram}
-              </a>
+              {/* Mesmo motivo do WhatsApp: `instagram` é um valor de exemplo, então no modo
+                  demonstração o perfil aparece como texto, sem levar a lugar nenhum. */}
+              {config.modoDemonstracao ? (
+                <span>@{config.instagram}</span>
+              ) : (
+                <a href={`https://instagram.com/${config.instagram}`} target="_blank" rel="noopener noreferrer">
+                  @{config.instagram}
+                </a>
+              )}
               <br />
               Atendimento: {config.horario}
             </p>
